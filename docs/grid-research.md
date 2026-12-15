@@ -26,3 +26,8 @@ Pure Exposure - https://www.youtube.com/watch?v=rgPapebcMyY
 - Qanta (PWR)
 - Eaton ()
 - GE Vernova
+
+(Dividends ETFs) SCHD European-domiciled (UCITS) alternatives
+- Vanguard FTSE All-World High Dividend Yield UCITS ETF
+- Fidelity US Quality Income UCITS ETF (FUSD)
+- SPDR S&P US Dividend Aristocrats UCITS ETF
